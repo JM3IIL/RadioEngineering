@@ -23,3 +23,6 @@ https://telecomshikaku.com/1rikutoku-r01-06-musen-a-18/
 ## TEモード、TMモード、TEMモード
 https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1243078667
 
+
+# 金属ロバストアンテナ
+https://built.itmedia.co.jp/bt/spv/2603/03/news130.html
