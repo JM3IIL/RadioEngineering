@@ -14,14 +14,14 @@ https://hegtel.com/angular-velocity.html
 
 
 
-角速度ω(オメガ)[rad/s]
-位相角θ(シータ)[rad]
-時間t[s]
+- 角速度ω(オメガ)[rad/s]
+- 位相角θ(シータ)[rad]
+- 時間t[s]
 
 θ = ωt
 
-周波数f[Hz]
-1サイクルに要する時間T[s]
+- 周波数f[Hz]
+- 1サイクルに要する時間T[s]
 
 f = 1/T
 
