@@ -6,10 +6,10 @@ Form Factor
  直流の場合は 1、正弦波の場合は 兀/（√2 ）＝ 1.11。
 
 -
-- 実効値 Vrms
-- 平均値 Vave
+- 実効値 $V_{rms}$
+- 平均値 $V_{ave}$
 
-$波形率 = \frac{V_rms}{V_ave}$
+$波形率 = \frac{V_{rms}}{V_{ave}}$
  
 
 https://pumpkinpai.web.fc2.com/Supple/Database/yougo_26ha.html
