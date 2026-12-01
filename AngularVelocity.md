@@ -14,9 +14,9 @@ https://hegtel.com/angular-velocity.html
 
 
 
-- 角速度ω(オメガ)[rad/s]
-- 位相角θ(シータ)[rad]
-- 時間t[s]
+- 角速度: $ω(オメガ)[rad/s]$
+- 位相角: $θ(シータ)[rad]$
+- 時間: $t[s]$
 
 θ = ωt
 
